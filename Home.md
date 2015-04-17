@@ -1,8 +1,8 @@
 Data Model for Site: 
 
-Contact  
-Bio  
+About   
 Videos  
 App  
-Home     
-Book Appointment
+Collaborate
+Bio     
+Home
